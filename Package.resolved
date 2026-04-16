@@ -1,0 +1,15 @@
+{
+  "originHash" : "491b2623b2c44e45721aa5bcbea3b6cd29c975f7198257342fd7d711325b9e28",
+  "pins" : [
+    {
+      "identity" : "plot",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/samalone/Plot.git",
+      "state" : {
+        "branch" : "samalone/all-fixes",
+        "revision" : "50ab6ce3865866b0a3f30f345f5f956e6f5ea17a"
+      }
+    }
+  ],
+  "version" : 3
+}
